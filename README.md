@@ -1,16 +1,53 @@
-## Hi there 👋
 
-<!--
-**c46lab/c46lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# C46 Lab_
 
-Here are some ideas to get you started:
+> Neugier kennt kein Alter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Über mich
+
+Mein Name ist Laszlo. Ich lebe in Wien.
+
+Mit 46 Jahren habe ich ein persönliches Projekt
+gestartet: C46 Lab.
+
+Ich möchte die Welt der Programmierung und
+der Computersysteme verstehen.
+
+## Meine Werkzeuge
+
+- C
+- Ubuntu Linux
+- Vim
+- GCC
+- Git
+
+## Meine Interessen
+
+- Systemprogrammierung
+- Elektronik
+- Embedded Systems
+- SQLite
+- Computergrafik
+
+## Das Projekt C46
+
+27.11.2026 – 27.11.2027
+
+Ein Jahr voller Lernen, Experimente,
+Fehler und neuer Erkenntnisse.
+
+Ich bin kein Experte.
+Ich bin ein neugieriger Mensch.
+
+## Meine Philosophie
+
+Learn. Build. Experiment. Document. Repeat.
+
+## Links
+
+- [Website](https://c46lab.com)
+- [YouTube](https://www.youtube.com/@c46lab)
+
+---
+
+**Neugier kennt kein Alter.**
